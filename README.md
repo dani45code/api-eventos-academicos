@@ -20,5 +20,5 @@ Hecha con Node.js, Express y MySQL, con autenticación JWT y roles (ORGANIZADOR 
 | PATCH | /api/inscripciones/:id/cancelar | ASISTENTE |
 
 ## Enlaces
-- API (HTTPS): (pendiente)
+- API (HTTPS): (https://api-eventos-academicos-55fj.onrender.com)
 - Frontend (HTTPS): (pendiente)
